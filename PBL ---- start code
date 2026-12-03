@@ -39,7 +39,7 @@ const int chipSelect = 16;                 // SD card chip select pin
 // ====================== GLOBAL VARIABLES + OBJECTS ======================
 
 ///// system status byte (8-bit bitmask)
-// Bit 0 (0x01) = Occupied   |   Bit 1 (0x02) = Too Hot   |   Bit 2 (0x04) = Help Requested
+// Bit 0 (0x01) = Occupied   |   Bit 1 (0x02) = Too Hot   |   Bit 2 (0x04) = Help Requested 
 uint8_t statusByte = 0; 
 #define BIT_OCCUPIED (1 << 0)         //Bitmask for bit 0 (binary 00000001)
 
@@ -262,7 +262,7 @@ void onUnknownCard() {
   Serial.println("ACCESS DENIED, UNKNOWN CARD");
   digitalWrite(RED_LED, HIGH);                            // turns on red LED to alert unknown card scan
   startIndicatorTimer(1000);                              // starts 1-second timer to turn off red LED (no delay)
-  updateDisplay();
+  updateDisplay(); 
 }
 
 void OnTimeExpired() {
